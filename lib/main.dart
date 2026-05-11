@@ -1,17 +1,38 @@
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(
-    MaterialApp(
-      home: Scaffold(
-        appBar: AppBar(
-          title: const Text("Git Practice"),
-        ),
-        body: const Center(
-          child: Text("hello flutter",
-          style: TextStyle(fontSize: 24),),
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: const HomeScreen(),
+    );
+  }
+}
+
+class HomeScreen extends StatelessWidget {
+  const HomeScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Git Practice'),
+      ),
+      body: Center(
+        child: ElevatedButton(
+          onPressed: () {
+            print('Button Clicked');
+          },
+          child: const Text('Click Me'),
         ),
       ),
-    )
-  );
+    );
+  }
 }
