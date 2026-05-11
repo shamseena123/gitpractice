@@ -8,7 +8,7 @@ void main() {
           title: const Text("Git Practice"),
         ),
         body: const Center(
-          child: Text("hello",
+          child: Text("hello flutter",
           style: TextStyle(fontSize: 24),),
         ),
       ),
